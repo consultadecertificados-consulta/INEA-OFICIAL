@@ -3,7 +3,7 @@ const baseDatos = {
 
 
     "a1b2c3d4-e5f6-47a8-b9c0-012e3f4a5b6ll779": { nombre:"YECENIA MARTINEZ CRUZ ", nivel: "SECUNDARIA", promedio: "8.6", conclusion: "2025-07-15", emision: "2025-07-20", lugar: "SAN LUIS POTOSI", id: "7278262471" },
-    "b2c3d4e5-f6a7-48b9-c0d1-023f4a5b6c72777-": { nombre: "NURY DIANEY CORTES AQUINO", nivel: "SECUNDARIA", promedio: "8.7", conclusion: "2020-10-17", emision: "2020-10-20", lugar:"CUILAPAM DE GUERRERO, OAXACA", id: "7379262582" },
+    "b2c3d4e5-f6a7-48b9-c0d1-023f4a5b6c727775": { nombre: "LUIS EDUARDO REYES GALLEGOS", nivel: "SECUNDARIA", promedio: "8.7", conclusion: "2017-10-15", emision: "2017-07-20", lugar:"TORREÓN,COAHUILA", id: "7379262582" },
     "c3d4e5f6-a7b8-49c0-d1e2-034a5b6c7d0077553": { nombre: "ELIZABETH COYOTE CASTAÑEDA", nivel: "SECUNDARIA", promedio: "8.6", conclusion: "2025-07-15", emision: "2025-07-20", lugar: "TOLUCA,EDO MEX", id: "7480262693" },
     "d4e5f6a7-b8c9-40d1-e2f3-045b6c7d8e947711-": { nombre: "ERICK AGUILERA HERNANDEZ", nivel: "SECUNDARIA", promedio: "8.9", conclusion: "2025-07-15", emision: "2025-07-20", lugar: "TEZIUTLÁN, PUEBLA", id: "7581262804" },
     "e5f6a7b8-c9d0-41e2-f3a4-050006c7d8e9f057-": { nombre: "LILIANA MESTA SANCHEZ", nivel: "SECUNDARIA", promedio: "8.6", conclusion: "2025-07-15", emision: "2025-07-20", lugar: "MONTERREY, NUEVO LEON", id: "7682262915" },
