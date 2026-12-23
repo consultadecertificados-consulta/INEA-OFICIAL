@@ -54,8 +54,8 @@ const baseDatos = {
     "0e1f2a3b-5c5d-46e7-f890-50b2c3d0004e5f056": { nombre: "JOSE JULIAN  CHAGALA RAMIREZ", nivel: "SECUNDARIA", promedio: "8.5", conclusion: "2025-07-15", emision: "2025-07-20", lugar: "MUNICIPIO DE MEDELLIN DE BRAVO,  VERACRUZ ", id: "3137267870" },
      // --- SEGUNDA TANDA DE REGISTROS SIMULADOS (50 ADICIONALES) ---
     "f7a1b2c3-d4e5-4a6b-c7d8-51f0a1b2c0003d169": { nombre: "FRANCISCA OLVERA MARTINEZ", nivel: "SECUNDARIA", promedio: "8.7", conclusion: "2025-07-15", emision: "2025-07-20", lugar: "MONTERREY, NUEVO LEON", id: "3238267981" },
-    "e6b2c3d4-f5a6-4b7c-d8e9-52a1b0002c3d4e255": { nombre: "ISAIAS ANGEL RESENDIS", nivel: "SECUNDARIA", promedio: "8.5", conclusion: "2015-07-15", emision: "2015-07-20", lugar: "CD JUAREZ , CHIHUAHUA", id: "3339268092" }, 
-    "d5c3d4e5-a6f7-4c8d-e9f0-53b2c3d4e5f366": { nombre: "ESPERANZA GONZALEZ REYES", nivel: "SECUNDARIA", promedio: "8.5", conclusion: "2025-07-15", emision: "2025-07-20", lugar: "HIDALGO,   TAMAULIPAS", id: "3440268203" },
+    "e6b2c3d4-f5a6-4b7c-d8e9-52a1b0002c3d4e255": { nombre: "ERIKA HERNANDEZ PEREZ", nivel: "SECUNDARIA", promedio: "8.7", conclusion: "2015-07-15", emision: "2015-07-20", lugar: "ESTADO DE SAN LUIS POTOSI", id: "3339268092" }, 
+    "d5c3d4e5-a6f7-4c8d-e9f0-53b2c3d4e5f36-": { nombre: "ESPERANZA GONZALEZ REYES", nivel: "SECUNDARIA", promedio: "8.5", conclusion: "2025-07-15", emision: "2025-07-20", lugar: "HIDALGO,   TAMAULIPAS", id: "3440268203" },
     "c4d4e5f6-b7a8-4d9e-f0a1-54c3d4e5f6a477": { nombre: "MARIO EFRAIN RODRIGUEZ MARTINEZ", nivel: "SECUNDARIA", promedio: "8.5", conclusion: "2025-07-15", emision: "2025-07-20", lugar: "LEÓN DE LOS ALDAMA,  GTO", id: "3541268314" },
     "b3e5f6a7-c8b9-4e0f-a1b2-55d4e5f6a7b577": { nombre: "OMAR SANTIAGO MARTINEZ", nivel: "SECUNDARIA", promedio: "8.5", conclusion: "2025-07-15", emision: "2025-07-20", lugar: "NICOLÁS ROMERO,   EDO MEX", id: "3642268425" },
     "a2f6a7b8-d9c0-4f1a-b2c3-56e5f6a7b8c657": { nombre: "JOSE LEONARDO MARTINEZ NIEVES", nivel: "PRIMARIA", promedio: "8.5", conclusion: "2026-07-15", emision: "2026-07-20", lugar: "GUADALAJARA,  JALISCO", id: "3743268536" },
