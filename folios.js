@@ -2,7 +2,7 @@
 const baseDatos = {
 
 
-    "a1b2c3d4-e5f6-47a8-b9c0-012e3f4a5b6ll77": { nombre:"JUAN CARLOS LIRA CUARTE", nivel: "SECUNDARIA", promedio: "8.6", conclusion: "2025-07-15", emision: "2025-07-20", lugar: "PROGRESO, YUCATÁN", id: "7278262471" },
+    "a1b2c3d4-e5f6-47a8-b9c0-012e3f4a5b6ll77": { nombre:"JUAN CARLOS LIRA DUARTE", nivel: "SECUNDARIA", promedio: "8.6", conclusion: "2025-07-15", emision: "2025-07-20", lugar: "PROGRESO, YUCATÁN", id: "7278262471" },
     "b2c3d4e5-f6a7-48b9-c0d1-023f4a5b6c727779": { nombre: "ANA ROSALBA BRISEÑO CARRANCO", nivel: "SECUNDARIA", promedio: "8.7", conclusion: "2016-08-15", emision: "2016-08-20", lugar:"GUADALAJARA, JALISCO ", id: "7379262582" },
     "c3d4e5f6-a7b8-49c0-d1e2-034a5b6c7d0077553": { nombre: "ELIZABETH COYOTE CASTAÑEDA", nivel: "SECUNDARIA", promedio: "8.6", conclusion: "2025-07-15", emision: "2025-07-20", lugar: "TOLUCA,EDO MEX", id: "7480262693" },
     "d4e5f6a7-b8c9-40d1-e2f3-045b6c7d8e9477117": { nombre: "KARLA IRIS PEREZ MORALES", nivel: "SECUNDARIA", promedio: "8.7", conclusion: "2025-07-15", emision: "2025-07-20", lugar: "GUSTAVO A. MADERO, CIUDAD DE MÉXICO", id: "7581262804" },
